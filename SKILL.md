@@ -1,5 +1,5 @@
 ---
-name: python-style
+name: python-coding-style-skills
 description: Write clean, idiomatic, PEP 8-compliant Python code with formatting and Pythonic idioms inspired by the requests library. Use whenever writing, editing, refactoring, or reviewing any Python (.py) file - covers indentation, line length, imports, naming, spacing, blank lines, docstrings, and Pythonic patterns (EAFP, comprehensions, context managers, truthiness). Prefers running black/ruff/isort when available.
 ---
 

@@ -1,4 +1,4 @@
-# python-style
+# python-coding-style-skills
 
 A [Claude Skill](https://docs.claude.com/en/docs/claude-code/skills) for writing clean, idiomatic, PEP 8-compliant Python — with the readability aesthetic of the [`requests`](https://github.com/psf/requests) library.
 
@@ -11,8 +11,8 @@ Use it whenever you write, edit, refactor, or review any `.py` file. It covers f
 Drop the skill into your skills directory:
 
 ```bash
-git clone https://github.com/<your-username>/python-style.git \
-  ~/.claude/skills/python-style
+git clone https://github.com/coldfire-x/python-coding-style-skills.git \
+  ~/.claude/skills/python-coding-style-skills
 ```
 
 User-scoped skills live in `~/.claude/skills/<skill-name>/`. Project-scoped skills live in `<project>/.claude/skills/<skill-name>/`. Either way, the directory must contain a `SKILL.md` at its root.
@@ -49,4 +49,3 @@ Out of scope: type hints, test/pytest conventions, project structure & packaging
 ## License
 
 MIT
-# python-coding-style-skills
